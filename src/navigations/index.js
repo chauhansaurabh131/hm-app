@@ -111,7 +111,7 @@ const MainNavigator = () => {
   const AuthStack = () => (
     <Stack.Navigator
       screenOptions={{headerShown: false}}
-      initialRouteName="DemoCode">
+      initialRouteName="NewMainScreen">
       <Stack.Screen name="MainScreenDemo" component={MainScreenDemo} />
       <Stack.Screen name="DemoCode" component={DemoCode} />
       <Stack.Screen name="NewMainScreen" component={NewMainScreen} />
