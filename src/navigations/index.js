@@ -295,7 +295,7 @@ const MainNavigator = () => {
     return (
       <Stack.Navigator
         screenOptions={{headerShown: false}}
-        initialRouteName={'DemoCode'}>
+        initialRouteName={'HomeTabs'}>
         <Stack.Screen name="DemoCode" component={DemoCode} />
 
         <Stack.Screen name="Abc" component={Abc} />
