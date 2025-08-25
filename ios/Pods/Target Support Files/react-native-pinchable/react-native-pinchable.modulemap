@@ -1,0 +1,6 @@
+framework module react_native_pinchable {
+  umbrella header "react-native-pinchable-umbrella.h"
+
+  export *
+  module * { export * }
+}

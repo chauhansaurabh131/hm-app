@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">562359368016-goaj8oi4f8tgeo001als2rib72da5dqs.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">562359368016</string>
+    <string name="google_api_key" translatable="false">AIzaSyAlYYuk3aQKGMD3krEzUt5J3umNu0HLnEE</string>
+    <string name="google_app_id" translatable="false">1:562359368016:android:fd8c4654ad76e4783ed455</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAlYYuk3aQKGMD3krEzUt5J3umNu0HLnEE</string>
+    <string name="google_storage_bucket" translatable="false">fir-notification-test-2.firebasestorage.app</string>
+    <string name="project_id" translatable="false">fir-notification-test-2</string>
+</resources>
