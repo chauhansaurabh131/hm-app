@@ -91,6 +91,23 @@
                     }
                 },
                 {
+                    "source": "/Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-date-picker/android/build/intermediates/packaged_res/debug/values-sv/values-sv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,111,171,227,286,330,391,439,499,551,597",
+                        "endColumns": "55,59,55,58,43,60,47,59,51,45,56",
+                        "endOffsets": "106,166,222,281,325,386,434,494,546,592,649"
+                    },
+                    "to": {
+                        "startLines": "34,64,65,72,73,95,96,97,134,152,155",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "3062,6343,6403,6996,7055,8591,8652,8700,11591,12992,13190",
+                        "endColumns": "55,59,55,58,43,60,47,59,51,45,56",
+                        "endOffsets": "3113,6398,6454,7050,7094,8647,8695,8755,11638,13033,13242"
+                    }
+                },
+                {
                     "source": "/Users/dreamworld/.gradle/caches/transforms-3/b9ae6420a11a2a96593b09906a0e6d08/transformed/jetified-play-services-base-18.3.0/res/values-sv/values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
@@ -105,23 +122,6 @@
                         "startOffsets": "4037,4144,4301,4428,4538,4679,4804,4927,5179,5327,5435,5597,5725,5879,6035,6101,6164",
                         "endColumns": "106,156,126,109,140,124,122,103,147,107,161,127,153,155,65,62,78",
                         "endOffsets": "4139,4296,4423,4533,4674,4799,4922,5026,5322,5430,5592,5720,5874,6030,6096,6159,6238"
-                    }
-                },
-                {
-                    "source": "/Users/dreamworld/Desktop/new/node_modules/react-native-date-picker/android/build/intermediates/packaged_res/debug/values-sv/values-sv.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,111,171,227,286,330,391,439,499,551,597",
-                        "endColumns": "55,59,55,58,43,60,47,59,51,45,56",
-                        "endOffsets": "106,166,222,281,325,386,434,494,546,592,649"
-                    },
-                    "to": {
-                        "startLines": "34,64,65,72,73,95,96,97,134,152,155",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "3062,6343,6403,6996,7055,8591,8652,8700,11591,12992,13190",
-                        "endColumns": "55,59,55,58,43,60,47,59,51,45,56",
-                        "endOffsets": "3113,6398,6454,7050,7094,8647,8695,8755,11638,13033,13242"
                     }
                 },
                 {

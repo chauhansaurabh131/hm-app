@@ -4,6 +4,23 @@
             "outputFile": "com.happymilan2.app-mergeDebugResources-52:/values-fr/values-fr.xml",
             "map": [
                 {
+                    "source": "/Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-date-picker/android/build/intermediates/packaged_res/debug/values-fr/values-fr.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,119,185,250,317,362,435,484,551,607,657",
+                        "endColumns": "63,65,64,66,44,72,48,66,55,49,66",
+                        "endOffsets": "114,180,245,312,357,430,479,546,602,652,719"
+                    },
+                    "to": {
+                        "startLines": "34,64,65,72,73,93,94,95,132,150,157",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "3145,6650,6716,7340,7407,8917,8990,9039,12004,13475,13936",
+                        "endColumns": "63,65,64,66,44,72,48,66,55,49,66",
+                        "endOffsets": "3204,6711,6776,7402,7447,8985,9034,9101,12055,13520,13998"
+                    }
+                },
+                {
                     "source": "/Users/dreamworld/.gradle/caches/transforms-3/da43dcad429ff8a880ebcc49f28e3872/transformed/jetified-react-android-0.73.0-debug/res/values-fr/values-fr.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25",
@@ -139,23 +156,6 @@
                         "startOffsets": "4141,4247,4427,4557,4666,4837,4970,5091,5369,5547,5659,5844,5980,6140,6319,6392,6459",
                         "endColumns": "105,179,129,108,170,132,120,112,177,111,184,135,159,178,72,66,83",
                         "endOffsets": "4242,4422,4552,4661,4832,4965,5086,5199,5542,5654,5839,5975,6135,6314,6387,6454,6538"
-                    }
-                },
-                {
-                    "source": "/Users/dreamworld/Desktop/new/node_modules/react-native-date-picker/android/build/intermediates/packaged_res/debug/values-fr/values-fr.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,119,185,250,317,362,435,484,551,607,657",
-                        "endColumns": "63,65,64,66,44,72,48,66,55,49,66",
-                        "endOffsets": "114,180,245,312,357,430,479,546,602,652,719"
-                    },
-                    "to": {
-                        "startLines": "34,64,65,72,73,93,94,95,132,150,157",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "3145,6650,6716,7340,7407,8917,8990,9039,12004,13475,13936",
-                        "endColumns": "63,65,64,66,44,72,48,66,55,49,66",
-                        "endOffsets": "3204,6711,6776,7402,7447,8985,9034,9101,12055,13520,13998"
                     }
                 },
                 {

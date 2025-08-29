@@ -9,73 +9,73 @@
 9        android:targetSdkVersion="33" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:3:5-67
-11-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:3:22-64
+11-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:3:22-64
 12    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
-12-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:4:5-76
-12-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:4:22-73
+12-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:4:5-76
+12-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:4:22-73
 13    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
-13-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:5:5-75
-13-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:5:22-72
+13-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:5:5-75
+13-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:5:22-72
 14    <uses-permission
-14-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:6:5-7:51
+14-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:6:5-7:51
 15        android:name="android.permission.READ_EXTERNAL_STORAGE"
-15-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:6:22-77
+15-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:6:22-77
 16        android:maxSdkVersion="32" />
-16-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:7:22-48
+16-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:7:22-48
 17    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-17-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:8:5-81
-17-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:8:22-78
+17-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:8:5-81
+17-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:8:22-78
 18    <uses-permission android:name="android.permission.CAMERA" />
-18-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:9:5-64
-18-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:9:22-62
+18-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:9:5-64
+18-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:9:22-62
 19
 20    <uses-feature
-20-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:10:5-85
+20-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:10:5-85
 21        android:name="android.hardware.camera"
-21-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:10:19-57
+21-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:10:19-57
 22        android:required="false" />
-22-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:10:58-82
+22-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:10:58-82
 23    <uses-feature
-23-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:11:5-91
+23-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:11:5-91
 24        android:name="android.hardware.camera.front"
-24-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:11:19-63
+24-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:11:19-63
 25        android:required="false" />
-25-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:11:64-88
+25-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:11:64-88
 26
 27    <uses-permission android:name="android.permission.RECORD_AUDIO" />
-27-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:12:5-71
-27-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:12:22-68
+27-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:12:5-71
+27-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:12:22-68
 28    <uses-permission android:name="android.permission.VIBRATE" />
-28-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:13:5-65
-28-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:13:22-63
+28-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:13:5-65
+28-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:13:22-63
 29    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-29-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/new/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-79
-29-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/new/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:22-76
+29-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-79
+29-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:22-76
 30    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-30-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/new/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:5-76
-30-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/new/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:22-73
+30-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:5-76
+30-->[:react-native-community_netinfo] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:22-73
 31    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required to to download files without a notification -->
-31-->[:react-native-firebase_auth] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/auth/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:5-68
-31-->[:react-native-firebase_auth] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/auth/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:22-65
+31-->[:react-native-firebase_auth] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/auth/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:5-68
+31-->[:react-native-firebase_auth] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/auth/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:22-65
 32    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
-32-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:5-88
-32-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:22-85
+32-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:5-88
+32-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:22-85
 33
 34    <uses-feature
-34-->[:react-native-camera] /Users/dreamworld/Desktop/new/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:12:5-14:36
+34-->[:react-native-camera] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:12:5-14:36
 35        android:name="android.hardware.camera.autofocus"
-35-->[:react-native-camera] /Users/dreamworld/Desktop/new/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:13:9-57
+35-->[:react-native-camera] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:13:9-57
 36        android:required="false" />
-36-->[:react-native-camera] /Users/dreamworld/Desktop/new/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:14:9-33
+36-->[:react-native-camera] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-camera/android/build/intermediates/merged_manifest/generalDebug/AndroidManifest.xml:14:9-33
 37
 38    <queries>
-38-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-11:15
+38-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-11:15
 39        <intent>
-39-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-10:18
+39-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-10:18
 40            <action android:name="android.media.action.IMAGE_CAPTURE" />
-40-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-73
-40-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:21-70
+40-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-73
+40-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:21-70
 41        </intent>
 42        <intent>
 42-->[com.razorpay:standard-core:1.6.54] /Users/dreamworld/.gradle/caches/transforms-3/8ccfe19512dd0c936413de94adb4bfbf/transformed/jetified-standard-core-1.6.54/AndroidManifest.xml:11:9-17:18
@@ -110,8 +110,8 @@
 59        <intent>
 59-->[com.razorpay:standard-core:1.6.54] /Users/dreamworld/.gradle/caches/transforms-3/8ccfe19512dd0c936413de94adb4bfbf/transformed/jetified-standard-core-1.6.54/AndroidManifest.xml:28:9-30:18
 60            <action android:name="android.intent.action.MAIN" />
-60-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:13-65
-60-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:21-62
+60-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:13-65
+60-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:21-62
 61        </intent>
 62        <intent>
 62-->[com.razorpay:standard-core:1.6.54] /Users/dreamworld/.gradle/caches/transforms-3/8ccfe19512dd0c936413de94adb4bfbf/transformed/jetified-standard-core-1.6.54/AndroidManifest.xml:31:9-35:18
@@ -242,137 +242,137 @@
 119-->[me.leolin:ShortcutBadger:1.1.22] /Users/dreamworld/.gradle/caches/transforms-3/33baa9f95b060905f1864947b1f2f57a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:22-86
 120
 121    <application
-121-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:15:5-34:19
+121-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:15:5-34:19
 122        android:name="com.happymilan2.MainApplication"
-122-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:16:7-38
+122-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:16:7-38
 123        android:allowBackup="false"
-123-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:20:7-34
+123-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:20:7-34
 124        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 124-->[androidx.core:core:1.9.0] /Users/dreamworld/.gradle/caches/transforms-3/131a14e650442bdc8d41eaaa9e5b4d34/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
 125        android:debuggable="true"
 126        android:extractNativeLibs="true"
 127        android:icon="@mipmap/ic_launcher"
-127-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:18:7-41
+127-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:18:7-41
 128        android:label="@string/app_name"
-128-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:17:7-39
+128-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:17:7-39
 129        android:roundIcon="@mipmap/ic_launcher_round"
-129-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:19:7-52
+129-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:19:7-52
 130        android:theme="@style/AppTheme"
-130-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:21:7-38
+130-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:21:7-38
 131        android:usesCleartextTraffic="true" >
-131-->/Users/dreamworld/Desktop/new/android/app/src/debug/AndroidManifest.xml:6:9-44
+131-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/debug/AndroidManifest.xml:6:9-44
 132        <activity
-132-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:22:7-33:18
+132-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:22:7-33:18
 133            android:name="com.happymilan2.MainActivity"
-133-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:23:9-37
+133-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:23:9-37
 134            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
-134-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:25:9-118
+134-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:25:9-118
 135            android:exported="true"
-135-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:28:9-32
+135-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:28:9-32
 136            android:label="@string/app_name"
-136-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:24:9-41
+136-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:24:9-41
 137            android:launchMode="singleTask"
-137-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:26:9-40
+137-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:26:9-40
 138            android:windowSoftInputMode="adjustResize" >
-138-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:27:9-51
+138-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:27:9-51
 139            <intent-filter>
-139-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:29:9-32:25
+139-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:29:9-32:25
 140                <action android:name="android.intent.action.MAIN" />
-140-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:13-65
-140-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:21-62
+140-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:13-65
+140-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:21-62
 141
 142                <category android:name="android.intent.category.LAUNCHER" />
-142-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:31:13-73
-142-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:31:23-70
+142-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:31:13-73
+142-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:31:23-70
 143            </intent-filter>
 144        </activity>
 145
 146        <provider
-146-->[:notifee_react-native] /Users/dreamworld/Desktop/new/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-12:40
+146-->[:notifee_react-native] /Users/dreamworld/Desktop/happymilan-app/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-12:40
 147            android:name="io.invertase.notifee.NotifeeInitProvider"
-147-->[:notifee_react-native] /Users/dreamworld/Desktop/new/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-68
+147-->[:notifee_react-native] /Users/dreamworld/Desktop/happymilan-app/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-68
 148            android:authorities="com.happymilan2.notifee-init-provider"
-148-->[:notifee_react-native] /Users/dreamworld/Desktop/new/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-73
+148-->[:notifee_react-native] /Users/dreamworld/Desktop/happymilan-app/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-73
 149            android:exported="false"
-149-->[:notifee_react-native] /Users/dreamworld/Desktop/new/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
+149-->[:notifee_react-native] /Users/dreamworld/Desktop/happymilan-app/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
 150            android:initOrder="-100" />
-150-->[:notifee_react-native] /Users/dreamworld/Desktop/new/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-37
+150-->[:notifee_react-native] /Users/dreamworld/Desktop/happymilan-app/node_modules/@notifee/react-native/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-37
 151
 152        <service
-152-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:9-14:40
+152-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:9-14:40
 153            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
-153-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-103
+153-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-103
 154            android:exported="false" />
-154-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-37
+154-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-37
 155        <service
-155-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:9-21:19
+155-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:9-21:19
 156            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
-156-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-95
+156-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-95
 157            android:exported="false" >
-157-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-37
+157-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-37
 158            <intent-filter>
-158-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
+158-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
 159                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-159-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
-159-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
+159-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
+159-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
 160            </intent-filter>
 161        </service>
 162
 163        <receiver
-163-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-30:20
+163-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-30:20
 164            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
-164-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-96
+164-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-96
 165            android:exported="true"
-165-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-36
+165-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-36
 166            android:permission="com.google.android.c2dm.permission.SEND" >
-166-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-73
+166-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-73
 167            <intent-filter>
-167-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
+167-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
 168                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-168-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
-168-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
+168-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
+168-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
 169            </intent-filter>
 170        </receiver>
 171
 172        <meta-data
-172-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:9-34:36
+172-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:32:9-34:36
 173            android:name="firebase_messaging_auto_init_enabled"
-173-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:33:13-64
+173-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:33:13-64
 174            android:value="true" />
-174-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:34:13-33
+174-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:34:13-33
 175        <meta-data
-175-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:35:9-37:32
+175-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:35:9-37:32
 176            android:name="com.google.firebase.messaging.default_notification_channel_id"
-176-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:36:13-89
+176-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:36:13-89
 177            android:value="" />
-177-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:37:13-29
+177-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:37:13-29
 178        <meta-data
-178-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:38:9-40:47
+178-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:38:9-40:47
 179            android:name="com.google.firebase.messaging.default_notification_color"
-179-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:39:13-84
+179-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:39:13-84
 180            android:resource="@color/white" />
-180-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-44
+180-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-44
 181        <meta-data
-181-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:9-11:36
+181-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:9-11:36
 182            android:name="app_data_collection_default_enabled"
-182-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-63
+182-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-63
 183            android:value="true" />
-183-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-33
+183-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-33
 184
 185        <service
-185-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:9-21:19
+185-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:13:9-21:19
 186            android:name="com.google.firebase.components.ComponentDiscoveryService"
-186-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-84
+186-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-84
 187            android:directBootAware="true"
-187-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-43
+187-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-43
 188            android:exported="false" >
-188-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-37
+188-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-37
 189            <meta-data
-189-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:85
+189-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:85
 190                android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
-190-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-120
+190-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-120
 191                android:value="com.google.firebase.components.ComponentRegistrar" />
-191-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:20:17-82
+191-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:20:17-82
 192            <meta-data
 192-->[com.google.firebase:firebase-auth:22.3.1] /Users/dreamworld/.gradle/caches/transforms-3/cedaefa63313dfd9f64ba909069b51f2/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:69:13-71:85
 193                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
@@ -424,81 +424,81 @@
 216        </service>
 217
 218        <provider
-218-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-27:38
+218-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:23:9-27:38
 219            android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
-219-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-88
+219-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-88
 220            android:authorities="com.happymilan2.reactnativefirebaseappinitprovider"
-220-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-86
+220-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:25:13-86
 221            android:exported="false"
-221-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-37
+221-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-37
 222            android:initOrder="99" />
-222-->[:react-native-firebase_app] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-35
+222-->[:react-native-firebase_app] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-35
 223        <provider
-223-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:35:9-43:20
+223-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:35:9-43:20
 224            android:name="com.ReactNativeBlobUtil.Utils.FileProvider"
-224-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:36:13-70
+224-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:36:13-70
 225            android:authorities="com.happymilan2.provider"
-225-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:37:13-60
+225-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:37:13-60
 226            android:exported="false"
-226-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:38:13-37
+226-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:38:13-37
 227            android:grantUriPermissions="true" >
-227-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:39:13-47
+227-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:39:13-47
 228            <meta-data
-228-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
+228-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
 229                android:name="android.support.FILE_PROVIDER_PATHS"
-229-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
+229-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
 230                android:resource="@xml/provider_paths" />
-230-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
+230-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
 231        </provider>
 232        <provider
-232-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:9-24:20
+232-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:16:9-24:20
 233            android:name="com.reactnative.ivpusic.imagepicker.IvpusicImagePickerFileProvider"
-233-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-94
+233-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-94
 234            android:authorities="com.happymilan2.provider"
-234-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-60
+234-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-60
 235            android:exported="false"
-235-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:13-37
+235-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:13-37
 236            android:grantUriPermissions="true" >
-236-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:20:13-47
+236-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:20:13-47
 237            <meta-data
-237-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
+237-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
 238                android:name="android.support.FILE_PROVIDER_PATHS"
-238-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
+238-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
 239                android:resource="@xml/ivpusic_imagepicker_provider_paths" />
-239-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
+239-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
 240        </provider>
 241
 242        <activity
-242-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:9-28:72
+242-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:26:9-28:72
 243            android:name="com.yalantis.ucrop.UCropActivity"
-243-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-60
+243-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-60
 244            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-244-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:13-69
+244-->[:react-native-image-crop-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:13-69
 245
 246        <provider
-246-->[:react-native-image-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-16:20
+246-->[:react-native-image-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-16:20
 247            android:name="com.imagepicker.ImagePickerProvider"
-247-->[:react-native-image-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-63
+247-->[:react-native-image-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-63
 248            android:authorities="com.happymilan2.imagepickerprovider"
-248-->[:react-native-image-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-71
+248-->[:react-native-image-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-71
 249            android:exported="false"
-249-->[:react-native-image-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
+249-->[:react-native-image-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
 250            android:grantUriPermissions="true" >
-250-->[:react-native-image-picker] /Users/dreamworld/Desktop/new/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-47
+250-->[:react-native-image-picker] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-47
 251            <meta-data
-251-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
+251-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
 252                android:name="android.support.FILE_PROVIDER_PATHS"
-252-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
+252-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
 253                android:resource="@xml/imagepicker_provider_paths" />
-253-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
+253-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
 254        </provider>
 255
 256        <activity
-256-->[:react-native-razorpay] /Users/dreamworld/Desktop/new/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-10:86
+256-->[:react-native-razorpay] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-10:86
 257            android:name="com.razorpay.CheckoutActivity"
-257-->[:react-native-razorpay] /Users/dreamworld/Desktop/new/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-57
+257-->[:react-native-razorpay] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-57
 258            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
-258-->[:react-native-razorpay] /Users/dreamworld/Desktop/new/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-83
+258-->[:react-native-razorpay] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-83
 259            android:exported="false"
 259-->[com.razorpay:standard-core:1.6.54] /Users/dreamworld/.gradle/caches/transforms-3/8ccfe19512dd0c936413de94adb4bfbf/transformed/jetified-standard-core-1.6.54/AndroidManifest.xml:45:13-37
 260            android:theme="@style/CheckoutTheme" >
@@ -506,27 +506,27 @@
 261            <intent-filter>
 261-->[com.razorpay:standard-core:1.6.54] /Users/dreamworld/.gradle/caches/transforms-3/8ccfe19512dd0c936413de94adb4bfbf/transformed/jetified-standard-core-1.6.54/AndroidManifest.xml:47:13-49:29
 262                <action android:name="android.intent.action.MAIN" />
-262-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:13-65
-262-->/Users/dreamworld/Desktop/new/android/app/src/main/AndroidManifest.xml:30:21-62
+262-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:13-65
+262-->/Users/dreamworld/Desktop/happymilan-app/android/app/src/main/AndroidManifest.xml:30:21-62
 263            </intent-filter>
 264        </activity>
 265
 266        <provider
-266-->[:react-native-share] /Users/dreamworld/Desktop/new/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-16:20
+266-->[:react-native-share] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:8:9-16:20
 267            android:name="cl.json.RNShareFileProvider"
-267-->[:react-native-share] /Users/dreamworld/Desktop/new/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-55
+267-->[:react-native-share] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:9:13-55
 268            android:authorities="com.happymilan2.rnshare.fileprovider"
-268-->[:react-native-share] /Users/dreamworld/Desktop/new/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-72
+268-->[:react-native-share] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:10:13-72
 269            android:exported="false"
-269-->[:react-native-share] /Users/dreamworld/Desktop/new/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
+269-->[:react-native-share] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-37
 270            android:grantUriPermissions="true" >
-270-->[:react-native-share] /Users/dreamworld/Desktop/new/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-47
+270-->[:react-native-share] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-47
 271            <meta-data
-271-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
+271-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:40:13-42:58
 272                android:name="android.support.FILE_PROVIDER_PATHS"
-272-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
+272-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:41:17-67
 273                android:resource="@xml/share_download_paths" />
-273-->[:react-native-blob-util] /Users/dreamworld/Desktop/new/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
+273-->[:react-native-blob-util] /Users/dreamworld/Desktop/happymilan-app/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:42:17-55
 274        </provider>
 275
 276        <activity
@@ -839,10 +839,10 @@
 435            android:permission="com.google.android.c2dm.permission.SEND" >
 435-->[com.google.firebase:firebase-messaging:23.4.1] /Users/dreamworld/.gradle/caches/transforms-3/42141c13a80777e90ae8d420bf0f4283/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:32:13-73
 436            <intent-filter>
-436-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
+436-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:27:13-29:29
 437                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-437-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
-437-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
+437-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:17-81
+437-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:28:25-78
 438            </intent-filter>
 439
 440            <meta-data
@@ -865,10 +865,10 @@
 451            android:exported="false" >
 451-->[com.google.firebase:firebase-messaging:23.4.1] /Users/dreamworld/.gradle/caches/transforms-3/42141c13a80777e90ae8d420bf0f4283/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:49:13-37
 452            <intent-filter android:priority="-500" >
-452-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
+452-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-20:29
 453                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-453-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
-453-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/new/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
+453-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:17-78
+453-->[:react-native-firebase_messaging] /Users/dreamworld/Desktop/happymilan-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/AndroidManifest.xml:19:25-75
 454            </intent-filter>
 455        </service>
 456
